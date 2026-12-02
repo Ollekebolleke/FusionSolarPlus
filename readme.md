@@ -1146,6 +1146,26 @@ When configuring the energy dashboard you need to provide the following settings
       <td>Flow Buy Power</td>
       <td align="center">kW</td>
    </tr>
+   <tr>
+      <td align="center">19</td>
+      <td>Daily Total Consumption</td>
+      <td align="center">kWh</td>
+   </tr>
+   <tr>
+      <td align="center">20</td>
+      <td>Daily Imported Grid Energy</td>
+      <td align="center">kWh</td>
+   </tr>
+   <tr>
+      <td align="center">21</td>
+      <td>Daily PV Feed-In Energy</td>
+      <td align="center">kWh</td>
+   </tr>
+   <tr>
+      <td align="center">22</td>
+      <td>Daily Self Used Energy</td>
+      <td align="center">kWh</td>
+   </tr>
 </table>
 </details>
 
@@ -1326,6 +1346,7 @@ This will set up a reproducible development environment with all dependencies in
 Special thanks to my sponsors!<br>
 <a href="https://github.com/wichtounet"><img src="https://images.weserv.nl/?url=github.com/wichtounet.png&mask=hexagon&w=80&h=80"/></a>
 <a href="https://github.com/roman893"><img src="https://images.weserv.nl/?url=github.com/roman893.png&mask=hexagon&w=80&h=80"/></a>
+<a href="https://github.com/vladocaniga"><img src="https://images.weserv.nl/?url=github.com/vladocaniga.png&mask=hexagon&w=80&h=80"/></a>
 <br>Want to join them? Check out my sponsor page [here!](https://github.com/sponsors/JortvanSchijndel)
 
 # Legal Notice
